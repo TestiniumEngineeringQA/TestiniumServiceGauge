@@ -11,6 +11,15 @@ tags:postTest_01
 * Yanıt JSON'unda "userId" değeri "1" olmalı
 * Yanıt JSON'unda "id" değeri "1" olmalı
 
+postTest_Wait
+---
+tags:postTest_Wait
+* GET isteği gönder "https://jsonplaceholder.typicode.com/posts/1"
+* Status kodu "200" olmalı
+* Bekleme yapılacak süre: "1020" saniye
+* Yanıt JSON'unda "userId" değeri "1" olmalı
+* Yanıt JSON'unda "id" değeri "1" olmalı
+
 postTest_02
 ---
 tags:postTest_02
